@@ -7,6 +7,7 @@ change people will notice; the Release workflow turns it into the next version's
 
 - Update yt-dlp 2026.10.26, gallery-dl 1.32.20.
 - Update yt-dlp 2026.10.26, gallery-dl 1.32.21.
+- Update yt-dlp 2026.11.23, gallery-dl 1.32.21.
 
 ## 0.2.2 (2026-11-03)
 
